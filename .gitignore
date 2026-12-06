@@ -1,0 +1,6 @@
+# Python
+__pycache__/
+*.pyc
+
+# Runtime data (firmware, licenses, phones, leases, settings)
+data/
