@@ -25,5 +25,5 @@ Everything is stored under `data\`: `firmware\`, `licenses\E2M|M2E\`, `templates
 - The 8821 and 8831 can't be converted. Licenses are node-locked to the phone's MAC.
 
 ## Licence
-Copyright (c) 2026 Nithin Eluvathingal. Released under the MIT License, see [LICENSE](LICENSE).
+Copyright (c) 2026 Nithin Eluvathingal. Released under the GNU General Public License v3.0 (GPL-3.0), see [LICENSE](LICENSE).
 Cisco firmware and migration licenses are obtained from Cisco and remain subject to Cisco's own terms.

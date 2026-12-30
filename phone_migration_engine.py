@@ -1,6 +1,6 @@
 """CiscoPhoneMigration engine: Cisco 7800/8800 Enterprise <-> MPP firmware conversion.
 
-Copyright (c) 2026 Nithin Eluvathingal. MIT License - see LICENSE.
+Copyright (c) 2026 Nithin Eluvathingal. GNU General Public License v3.0 (GPL-3.0) - see LICENSE.
 
 Stdlib only.  Contains:
   * stores for firmware loads, migration licenses and the phone inventory
@@ -36,7 +36,7 @@ import base64
 import zipfile
 
 APP_NAME = "CiscoPhoneMigration"
-APP_VERSION = "1.0.0"
+APP_VERSION = "1.0.1"
 AUTHOR = "Nithin Eluvathingal"
 
 APP_DIR = os.path.dirname(os.path.abspath(__file__))

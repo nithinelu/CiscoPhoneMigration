@@ -1,6 +1,6 @@
 """CiscoPhoneMigration - Cisco 7800/8800 Enterprise <-> MPP conversion workbench (Tkinter GUI).
 
-Copyright (c) 2026 Nithin Eluvathingal. MIT License - see LICENSE.
+Copyright (c) 2026 Nithin Eluvathingal. GNU General Public License v3.0 (GPL-3.0) - see LICENSE.
 """
 from __future__ import annotations
 
@@ -21,7 +21,7 @@ DIR_LABEL = {E2M: "Enterprise → MPP", M2E: "MPP → Enterprise"}
 
 APP_TAGLINE = "Cisco IP Phone 7800/8800 · Enterprise ↔ MPP conversion"
 AUTHOR = "Nithin Eluvathingal"
-LICENCE = "MIT License"
+LICENCE = "GPL-3.0 License"
 CREDIT = f"© 2026 {AUTHOR} · {LICENCE}"
 
 C = {"bg": "#F3F6FA", "surface": "#FFFFFF", "ink": "#1E2A38", "muted": "#6B7785", "line": "#D6DDE6",
@@ -69,7 +69,7 @@ NOT ELIGIBLE: 8821, 8831.  Licenses are node-locked to the MAC.
 Windows Firewall must allow UDP 67/69 and TCP 80 (button on the Servers tab shows the commands).
 
 ────────────────────────────────────────
-© 2026 Nithin Eluvathingal · MIT License (see the LICENSE file). Provided as is, without warranty.
+© 2026 Nithin Eluvathingal · GPL-3.0 License (see the LICENSE file). Provided as is, without warranty.
 Cisco firmware and migration licenses come from Cisco and remain subject to Cisco's terms.
 """
 
